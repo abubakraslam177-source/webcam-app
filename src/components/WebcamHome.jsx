@@ -1,34 +1,3 @@
-// import React, { useCallback, useRef, useState } from 'react'
-// import App from '../App'
-// import Webcam from 'react-webcam'
-
-// function WebcamHome() {
-//   const[imgSrc,setImgSrc]=useState(null);
-//   const webcamRef=useRef(null);
-//   const capture=useCallback(()=>{
-//     const abc=webcamRef.current.getScreenshot();
-//     setImgSrc(abc);
-//   },[webcamRef]);
-//   const Retake=()=>{
-//     setImgSrc(null);
-//   }
-//   return (
-//     <div style={{ textAlign: "center" }}>
-    
-//       <h1>Webam</h1>
-//       <div>
-// {imgSrc?(<img src={imgSrc}  style={{  borderRadius: "8px" }}/>):( <Webcam ref={webcamRef}   style={{ borderRadius: "8px" }}/>)}</div>
-// <div style={{ marginTop: "15px" }}>
-// {imgSrc?( <button type='button' onClick={Retake}>Retake Photo</button>):(<button type='button' onClick={capture}> Take Photo</button>)}
-// </div>      
-      
-  
-//     </div>
-//   )
-// }
-
-// export default WebcamHome
-
 import React, { useCallback, useRef, useState } from "react";
 import Webcam from "react-webcam";
 
